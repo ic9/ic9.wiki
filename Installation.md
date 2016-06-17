@@ -23,7 +23,7 @@ Lastly bin links need to be setup. See the 'Configuring' section below.
 
 IF all went well you should be able to run the commands below.
 
-![IC9 Logo](https://github.com/ic9/ic9/wiki/img/ic9_postinstall_winders.png)
+![IC9 Logo](https://github.com/ic9/ic9/wiki/img/Installation/ic9_postinstall_winders.png)
 
 
 ### Build From Source
@@ -44,7 +44,7 @@ Note: The js-doc task will fail if the Node.js and JSdoc dependencies aren't
 met. No big deal, you just won't have the js docs built but they're available
 online.
 
-![IC9 Logo](https://github.com/ic9/ic9/wiki/img/ic9_build_winders.png)
+![IC9 Logo](https://github.com/ic9/ic9/wiki/img/Installation/ic9_build_winders.png)
 
 #### Configuring
 ***nix:**
