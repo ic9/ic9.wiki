@@ -1,8 +1,13 @@
 # Getting Started
 
+**Contents**
+* [Referencing API Docs](##Referencing API Docs)
+* [The Interactive shell](##The Interactive shell)
+* [Creating and Running Scripts](##Creating and Running Scripts)
+
 So you have [Ic9 installed](https://github.com/ic9/ic9/wiki/Installation) now. This article will go through some a few key points of Ic9 and some examples to get you on your feet.
 
-## What Objects and Functions Are Available?
+## Referencing API Docs
 
 You can always refer to the [API Documentation](http://rsv-code.github.io/ic9/js/index.html). If you are interested in developing Java code using Ic9 you can reference the [Ic9 Javadoc](http://rsv-code.github.io/ic9/java/index.html).
 
@@ -74,4 +79,4 @@ IC9> exit();
 IC9> exit
 ```
 
-## Creating and Running scripts
+## Creating and Running Scripts
