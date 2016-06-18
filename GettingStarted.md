@@ -54,3 +54,24 @@ IC9> console.error('test');
 When running in shell mode, values returned from function calls or by simply evaluating a variable are printed to the console in a JSON string format. There is one caviat. If the object has functions defined the functions won't be part of the object itself but still printed below.
 
 ![Screen shot print sys object](https://github.com/ic9/ic9/wiki/img/GettingStarted/PrintSysObject.png)
+
+
+
+Including Javascript files. The include function takes a string as the only argument with the relative path for the Javascript file to include. Below we load a standard library file uuid.js and after that we can use the object to generate IDs.
+
+```
+IC9> include ('common/uuid.js');
+IC9> uuid.get();
+ed1ed815-313c-4efb-a0e7-67b809d75bad
+IC9>
+```
+
+If you're done and want to exit the shell simply run the exit() function or use the 'exit' shortcut command. Note, the 'exit' shortcut command is only available in the interactive shell.
+
+```
+IC9> exit();
+// or
+IC9> exit
+```
+
+## Creating and Running scripts
