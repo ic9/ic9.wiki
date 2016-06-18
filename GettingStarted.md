@@ -1,9 +1,9 @@
 # Getting Started
 
 **Contents**
-* [Referencing API Docs](##Referencing API Docs)
-* [The Interactive shell](##The Interactive shell)
-* [Creating and Running Scripts](##Creating and Running Scripts)
+* [Referencing API Docs](#referencing-api-docs)
+* [The Interactive Shell](#the-interactive-shell)
+* [Creating and Running Scripts](#creating-and-running-scripts)
 
 So you have [Ic9 installed](https://github.com/ic9/ic9/wiki/Installation) now. This article will go through some a few key points of Ic9 and some examples to get you on your feet.
 
@@ -12,7 +12,7 @@ So you have [Ic9 installed](https://github.com/ic9/ic9/wiki/Installation) now. T
 You can always refer to the [API Documentation](http://rsv-code.github.io/ic9/js/index.html). If you are interested in developing Java code using Ic9 you can reference the [Ic9 Javadoc](http://rsv-code.github.io/ic9/java/index.html).
 
 
-## The Interactive shell
+## The Interactive Shell
 
 The quickest way to try out Ic9 is to bring up the interactive shell. Simply type ic9 from the command line and it will open the shell.
 
