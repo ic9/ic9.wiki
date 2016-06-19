@@ -2,15 +2,17 @@
 * [The Interactive Shell](#the-interactive-shell)
 * [Creating and Running Scripts](#creating-and-running-scripts)
 * [Including Files](#including-files)
+* [Helper Functions](#helper-functions)
+* [Object Properties](#object-properties)
 
 So you have [Ic9 installed](https://github.com/ic9/ic9/wiki/Installation) now. This article will go through some a few key points of Ic9 and some examples to get you on your feet.
 
-## Referencing API Docs
+### Referencing API Docs
 
 You can always refer to the [API Documentation](http://rsv-code.github.io/ic9/js/index.html). If you are interested in developing Java code using Ic9 you can reference the [Ic9 Javadoc](http://rsv-code.github.io/ic9/java/index.html).
 
 
-## The Interactive Shell
+### The Interactive Shell
 
 The quickest way to try out Ic9 is to bring up the interactive shell. Simply type ic9 from the command line and it will open the shell.
 
@@ -77,7 +79,7 @@ IC9> exit();
 IC9> exit
 ```
 
-## Creating and Running Scripts
+### Creating and Running Scripts
 
 To create a new Ic9 script just use your favorite text editor. By convention Javascript files end in .js but this isn't required.
 
@@ -107,7 +109,7 @@ Hello Ic9
 ```
 
 
-## Including Files
+### Including Files
 
 Within Nashorn there exists a function called 'load' that can be used to load other Javascript files. This function is available in Ic9 like all Nashorn functionality. Ic9 defines another function to load scripts 'include'. Include works a little differently as it searches a few locations for the file. Here's an example.
 
@@ -124,3 +126,41 @@ Assuming we are currently in the /home/myname/scripts directory, Ic9 will search
 First it simply looks in the current directory. Next it reads the installed.json file in the .ipm directory if it exists and looks in each package directory for the file. IPM is the Ic9 package manager and it installs packages within the .ipm directory. Lastly it searches the Ic9 install directory within the stdjslib directory. This is the standard library Javascript directory.
 
 Finally if the file can't be found in any of those places an exception is thrown.
+
+
+### Helper Functions
+
+Ic9 comes with a small number of helper functions to make life easier. Use them if you like. They are defined in jsenv.js file which is automatically included when Ic9 starts up. Here's an overview of some of them.
+
+* isDef(): Checks to see if a variable is defined. Returns true for defined and false for not.
+* setDef(): Checks to see if the provided variable is defined, if not it uses the second argument to define it.
+* isObj(): Checks to see if the variable is an object.
+* isArr(): Checks to see if the variable is an array.
+* isFunct(): Checks to see if the variable is a function.
+* isString(): Checks to see if the variable is a string.
+* isNumber(): Checks to see if the variable is a number.
+* isBool(): Checks to see if the variable is a boolean.
+* startsWith(): Checks to see if a string starts with another string.
+* contains(): Checks to see if a string contains another string.
+
+
+### Object Properties
+
+Ic9 defines a few properties that most objects should have.
+
+* jstr(): Creates a JSON string representation of the object. This method by default uses pretty print for the result JSON string but can be set to false.
+* contains(): Returns true if the object contains the provided property name.
+* mixin(): Mixes in the provided object into the current object.
+* length(): Returns an integer with the number of properties in the object.
+
+```
+IC9> var obj = { name: 'austin' };
+// Converting the object to JSON with jstr().
+IC9> console.log(obj.jstr());
+{
+	"name":"austin"
+}
+// Converting the object to JSON without pretty print with jstr(false).
+IC9> console.log(obj.jstr(false));
+{"name":"austin"}
+```
