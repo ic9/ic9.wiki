@@ -130,7 +130,7 @@ Finally if the file can't be found in any of those places an exception is thrown
 
 ### Helper Functions
 
-Ic9 comes with a small number of helper functions to make life easier. Use them if you like. They are defined in jsenv.js file which is automatically included when Ic9 starts up. Here's an overview of some of them.
+Ic9 comes with a small number of helper functions to make life easier. Use them if you like. They are defined in [jsenv.js](http://rsv-code.github.io/ic9/js/jsenv.js.html) file which is automatically included when Ic9 starts up. Here's an overview of some of them.
 
 * isDef(): Checks to see if a variable is defined. Returns true for defined and false for not.
 * setDef(): Checks to see if the provided variable is defined, if not it uses the second argument to define it.
