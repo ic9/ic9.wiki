@@ -1,3 +1,5 @@
+# Getting Started
+
 * [Referencing API Docs](#referencing-api-docs)
 * [The Interactive Shell](#the-interactive-shell)
 * [Creating and Running Scripts](#creating-and-running-scripts)
