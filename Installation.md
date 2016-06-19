@@ -1,5 +1,3 @@
-# Installation
-
 There are currently 2 ways to install Ic9. The first and easiest is to
 download the binary zipped release. The Second and more involved way is
 to clone the repository and build. The main benefit to building from source

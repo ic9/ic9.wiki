@@ -1,9 +1,7 @@
-# Getting Started
-
-**Contents**
 * [Referencing API Docs](#referencing-api-docs)
 * [The Interactive Shell](#the-interactive-shell)
 * [Creating and Running Scripts](#creating-and-running-scripts)
+* [Including Files](#including-files)
 
 So you have [Ic9 installed](https://github.com/ic9/ic9/wiki/Installation) now. This article will go through some a few key points of Ic9 and some examples to get you on your feet.
 
@@ -80,3 +78,49 @@ IC9> exit
 ```
 
 ## Creating and Running Scripts
+
+To create a new Ic9 script just use your favorite text editor. By convention Javascript files end in .js but this isn't required.
+
+hello.js:
+```
+console.log('Hello Ic9!');
+```
+
+Running the script:
+```
+$ ic9 hello.js
+Hello Ic9
+```
+
+If you're using *nix platform and created the symlink for ic9 in /usr/bin you can use the shebang (#!) line inside the script and given you have execute permissions on the file can run it like other programs/scripts.
+
+hello.js:
+```
+#!/usr/bin/ic9
+console.log('Hello Ic9!');
+```
+
+You can then run the script like this.
+```
+$ ./hello.js
+Hello Ic9
+```
+
+
+## Including Files
+
+Within Nashorn there exists a function called 'load' that can be used to load other Javascript files. This function is available in Ic9 like all Nashorn functionality. Ic9 defines another function to load scripts 'include'. Include works a little differently as it searches a few locations for the file. Here's an example.
+
+```
+include('io/file.js');
+```
+
+Assuming we are currently in the /home/myname/scripts directory, Ic9 will search the following directories in this order for the script.
+
+1. /home/myname/scripts/io/file.js
+2. /home/myname/scripts/.ipm/&lt;pkg-name&gt;/io/file.js
+3. /&lt;IC9_HOME&gt;/stdjslib/io/file.js
+
+First it simply looks in the current directory. Next it reads the installed.json file in the .ipm directory if it exists and looks in each package directory for the file. IPM is the Ic9 package manager and it installs packages within the .ipm directory. Lastly it searches the Ic9 install directory within the stdjslib directory. This is the standard library Javascript directory.
+
+Finally if the file can't be found in any of those places an exception is thrown.
