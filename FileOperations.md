@@ -55,4 +55,19 @@ if (file.exists('myDir') && file.isDir('myDir')) {
 
 ## Others
 
-There are a number of other functions including cp, mkdir, unlink, mv, listDir, rmdir and others. Check out the [API document here](http://rsv-code.github.io/ic9/js/file.html).
+There are a number of other functions including cp, mkdir, unlink, mv, listDir, and rmdir. Check out the [API document here](http://rsv-code.github.io/ic9/js/file.html).
+
+
+## Store/Retrieve Objects (Pickle)
+
+Are you familiar with Pickle in Python? If not, no worries. Pickle just means serializing and deserializing objects. In Ic9 Javascript objects come with the jstr() method so any object can be converted to/from a JSON string. This functionality along with file.read() and file.write() make up the Picke functionality.
+
+```
+var myObj = { firstName: 'Tyler', lastName: 'Durden' };
+
+// Store object.
+file.write('myObj.json', myObj.jstr());
+
+// Retrieve object. (Using standard JSON.parse() Javascript function.)
+var myObj = JSON.parse(file.read('myObj.json'));
+```
