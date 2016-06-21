@@ -14,4 +14,4 @@ Welcome to the Ic9 wiki! More documents and examples forthcoming.
 ### Feature Articles and Tutorials
 
 * [File Operations](https://github.com/ic9/ic9/wiki/FileOperations)
-* [HTTP Server](https://github.com/ic9/ic9/wiki/HttpServer)
+* [Web Server](https://github.com/ic9/ic9/wiki/WebServer)
